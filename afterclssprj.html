@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[type="text"] {
+            border: 2px dashed red;
+        }
+    
+        input[type="number"] {
+            border: 2px dashed blue;
+        }
+    
+        ul>li {
+            color: green;
+        }
+    
+        h2+p {
+            color: orange;
+            font-size: 30px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+        }
+    
+        p::first-letter {
+            
+            color: blue;
+    
+        }
+    
+        a:hover {
+            font-size: 50px;
+            color: green;
+        }
+    
+        a::after {
+            content: "👨‍🎓";
+    
+        }
+    
+        
+        h2::before {
+            content: "⭐ ";
+        }
+    
+        
+    
+        p:not(#id1) {
+            border: 2px solid black;
+        }
+    
+        * {
+            text-align: center;
+            background-color: lightblue;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Nhssvl admission form</h1>
+    <label for="name">Name</label>
+    <input type="text"><br><br>
+    <label for="number">Number</label>
+    <input type="number"><br>
+    <ul>
+        <h2>Favorite Subject</h2>
+        <li>math</li>
+        <li>science</li>
+        <li>english</li>
+        <li>SST</li>
+    </ul>
+    <h2> fill out form</h2>
+    <p id="id1">Please write in the given boxes</p>
+    <p id="id2">Why you want to go into this school?</p>
+    <p>What grade?
+
+    </p>
+    <p>Any speacial prefernces?
+
+    </p>
+</body>
+</html>
